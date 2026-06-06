@@ -1,0 +1,6 @@
+"0","tabla_nivel_educativo<- data.frame(sort(table(data$Nivel_Educativo),"
+"0","                                      decreasing = TRUE))"
+"0",""
+"0","colnames(tabla_nivel_educativo) <- c(""Nivel Educativo"", ""Frecuencia"")"
+"0",""
+"0","tabla_nivel_educativo"

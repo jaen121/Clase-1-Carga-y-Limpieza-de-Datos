@@ -1,0 +1,4 @@
+"0","library(writexl)"
+"0",""
+"0","write_xlsx(data_sin_errores,"
+"0","           ""C:\\Users\\Jairo\\Desktop\\Clase_1_especializacion\\Resultados\\data_listos.xlsx"")"
